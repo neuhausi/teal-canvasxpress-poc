@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penguins Demo</title>
+<style>
+  body { margin:0; background:#0f1115; color:#e6e6e6; font-family:system-ui,sans-serif;
+         display:flex; flex-direction:column; align-items:center; gap:14px; padding:20px; }
+  h1 { font-size:16px; font-weight:600; margin:4px 0; }
+  img { max-width:min(1000px,96vw); width:100%; height:auto; border-radius:8px;
+        box-shadow:0 2px 16px rgba(0,0,0,.5); background:#fff; }
+  .row { display:flex; gap:10px; }
+  button { background:#2563eb; color:#fff; border:0; padding:8px 14px; border-radius:6px;
+           font-size:13px; cursor:pointer; }
+  small { color:#9aa4b2; }
+</style>
+</head>
+<body>
+  <h1>teal.widgets PR #371 — CanvasXpress in plot_with_settings</h1>
+  <img id="g" src="penguins-demo.gif" alt="Penguins demo animation">
+  <div class="row">
+    <button onclick="var g=document.getElementById('g');g.src='penguins-demo.gif?'+Date.now();">Replay</button>
+  </div>
+  <small>~/Downloads/penguins-demo.gif · 1000px · 15fps · 48.5s</small>
+</body>
+</html>
